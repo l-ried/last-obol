@@ -1,0 +1,13 @@
+{
+  "name": "LAST OBOL: Coin-Flip Dungeon",
+  "short_name": "LAST OBOL",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#181726",
+  "theme_color": "#181726",
+  "icons": [
+    {"src": "icon.png", "sizes": "180x180", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}
